@@ -1,0 +1,251 @@
+/* Estilos adicionales para catalogo-producto.html */
+body {
+    background-color: var(--bg-light);
+}
+
+.header-sub {
+    position: relative;
+    padding: 20px 0;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+}
+
+.product-page {
+    padding: 60px 0;
+}
+
+.product-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+@media (max-width: 900px) {
+    .product-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+.product-gallery {
+    padding: 20px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px -10px rgba(153, 0, 153, 0.05);
+}
+
+.gallery-main {
+    height: 500px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--gradient-primary);
+    opacity: 0.9;
+}
+
+.product-badge {
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    padding: 5px 0;
+}
+
+.product-title-main {
+    font-size: 2.5rem;
+    color: var(--text-dark);
+    line-height: 1.1;
+    margin-bottom: 15px;
+    margin-top: 10px;
+}
+
+.product-subtitle {
+    font-size: 1.1rem;
+    color: var(--text-muted);
+}
+
+/* Tabs */
+.tabs {
+    display: flex;
+    gap: 15px;
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 0;
+}
+
+.tab-btn {
+    background: transparent;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    cursor: pointer;
+    position: relative;
+    transition: var(--transition);
+}
+
+.tab-btn:hover {
+    color: var(--primary);
+}
+
+.tab-btn.active {
+    color: var(--primary);
+}
+
+.tab-btn.active::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: var(--gradient-primary);
+    border-radius: 3px 3px 0 0;
+}
+
+.tab-content {
+    display: none;
+    animation: fadeIn 0.4s ease forwards;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+/* Ficha Tecnica Table */
+.specs-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.specs-table th, .specs-table td {
+    padding: 15px;
+    border-bottom: 1px solid var(--border-color);
+    text-align: left;
+}
+
+.specs-table th {
+    font-weight: 700;
+    color: var(--text-dark);
+    width: 40%;
+}
+
+.specs-table td {
+    color: var(--text-muted);
+}
+
+.specs-table tr:hover {
+    background-color: var(--primary-light);
+}
+
+.features-list {
+    list-style: none;
+    padding: 0;
+}
+
+.features-list li {
+    padding: 15px 0;
+    border-bottom: 1px dashed var(--border-color);
+    line-height: 1.6;
+    display: flex;
+    gap: 10px;
+}
+.features-list li i {
+    font-size: 1.5rem;
+    flex-shrink: 0;
+}
+
+/* ================================================
+   RESPONSIVE - Catálogo / Detalle de Producto
+   ================================================ */
+
+/* ---- TABLET (≤ 900px) ---- */
+@media (max-width: 900px) {
+    .product-layout {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .gallery-main {
+        height: 320px;
+    }
+
+    .product-title-main {
+        font-size: 2rem;
+    }
+}
+
+/* ---- MOBILE (≤ 768px) ---- */
+@media (max-width: 768px) {
+    .product-page { padding: 40px 0; }
+
+    .gallery-main { height: 260px; }
+
+    .product-title-main { font-size: 1.6rem; }
+
+    .product-subtitle { font-size: 1rem; }
+
+    /* Tabs: permitir scroll horizontal si hay muchas */
+    .tabs {
+        overflow-x: auto;
+        flex-wrap: nowrap;
+        -webkit-overflow-scrolling: touch;
+        padding-bottom: 5px;
+    }
+    .tab-btn {
+        white-space: nowrap;
+        padding: 8px 16px;
+        font-size: 0.9rem;
+    }
+
+    /* Tabla de specs: apilar en dos filas */
+    .specs-table th,
+    .specs-table td {
+        display: block;
+        width: 100%;
+        padding: 10px 15px;
+    }
+    .specs-table th {
+        padding-bottom: 2px;
+        border-bottom: none;
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        color: var(--primary);
+    }
+    .specs-table td {
+        padding-top: 2px;
+        font-size: 0.95rem;
+    }
+    .specs-table tr {
+        display: block;
+        border-bottom: 1px solid var(--border-color);
+        padding: 8px 0;
+    }
+
+    /* Header sub en catálogos */
+    .header-sub .header-container {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    .header-sub .btn-outline-purple {
+        font-size: 0.85rem;
+        padding: 8px 16px;
+    }
+}
+
+/* ---- MOBILE PEQUEÑO (≤ 480px) ---- */
+@media (max-width: 480px) {
+    .gallery-main { height: 200px; }
+
+    .product-title-main { font-size: 1.4rem; }
+
+    .product-badge { font-size: 0.7rem; }
+
+    .features-list li {
+        font-size: 0.9rem;
+        padding: 12px 0;
+    }
+
+    .specs-table th { font-size: 0.75rem; }
+    .specs-table td { font-size: 0.9rem; }
+}
+

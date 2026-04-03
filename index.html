@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoraTech | Soluciones Audiovisuales Interactivas</title>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Fuente Ethnocentric para el Logo -->
+    <link href="https://fonts.cdnfonts.com/css/ethnocentric" rel="stylesheet">
+    <!-- BoxIcons para iconos limpios -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- Estilos Core -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <span class="logo-mora">MORA</span><span class="logo-tech">TECH</span>
+            </a>
+            
+            <nav class="navbar" id="navbar">
+                <ul class="nav-list">
+                    <li><a href="#hero" class="nav-link">Inicio</a></li>
+                    <li><a href="#nosotros" class="nav-link">Acerca de nosotros</a></li>
+                    <li><a href="#proveedores" class="nav-link">Proveedores</a></li>
+                    <li><a href="#catalogo" class="nav-link">Catálogo</a></li>
+                    <li><a href="#contacto" class="nav-link btn-contacto">Contáctanos</a></li>
+                </ul>
+            </nav>
+            
+            <div class="menu-toggle" id="menu-toggle">
+                <i class='bx bx-menu'></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-slider">
+            <!-- Slide 1 -->
+            <div class="slide active" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.7)), url('file:///C:/Users/keste/.gemini/antigravity/brain/4f73abf6-63ea-4a24-8899-ae72081f21f9/hero_bg_1775092621131.png');">
+                <div class="container hero-content">
+                    <h1 class="hero-title">
+                        Innovación audiovisual para tu <span class="highlight">entorno profesional</span>
+                    </h1>
+                    <p class="hero-subtitle">Pantallas interactivas, proyectores y soluciones LED diseñadas para transformar tus espacios.</p>
+                    <div class="hero-buttons">
+                        <a href="#catalogo" class="btn btn-primary">Ver Catálogo</a>
+                        <a href="#nosotros" class="btn btn-outline">Conócenos</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Mas slides se pueden agregar aqui -->
+        </div>
+    </section>
+
+    <!-- Acerca de Nosotros -->
+    <section class="nosotros section" id="nosotros">
+        <div class="container">
+            <div class="section-title-wrap">
+                <span class="section-subtitle">NUESTRA EMPRESA</span>
+                <h2 class="section-title">Acerca de MoraTech</h2>
+            </div>
+            
+            <div class="nosotros-grid">
+                <div class="nosotros-text">
+                    <p style="text-align: justify;">La fundadora de MoraTech ha posicionado por más de 2 décadas en el mercado colombiano y de Latinoamérica las más prestigiosas marcas de audiovisual. MoraTech surgió con la visión de apoyar a marcas de nivel mundial para que puedan llegar a los mercados emergentes y con esto ayudar a mejorar la tecnología en nuestra región, tomada de la mano de la transformación digital.</p>
+                    <p style="text-align: justify;">Desde entonces ha creado un equipo alterno compuesto por profesionales apasionados por el audiovisual y la tecnología que nos ayudan de manera directa e indirecta, dedicados a ofrecer soluciones innovadoras y los servicios para poner en marcha las soluciones sugeridas a nuestros clientes.</p>
+                    
+                    <!-- Boton con animacion glow -->
+                    <a href="#catalogo" class="btn btn-primary btn-glow mt-2">Más información</a>
+                </div>
+                
+                <div class="nosotros-media">
+                    <video class="shadow-colored" style="width: 100%; height: auto; border-radius: 20px;" controls>
+                        <source src="video/nosotros.mp4" type="video/mp4">
+                        Tu navegador no soporta el video.
+                    </video>
+                </div>
+            </div>
+            
+            <div class="mision-vision-grid mt-4">
+                <div class="card-glass shadow-colored border-top-pink">
+                    <div class="card-header-line">
+                        <span class="badge">MISIÓN</span>
+                        <hr>
+                    </div>
+                    <p>Impulsar el éxito de nuestros clientes mediante la venta de soluciones audiovisuales innovadoras traídas directamente de las fábricas que desarrollan los productos para las marcas más reconocidas, creando una nueva manera de hacer negocio con esto traer siempre las últimas tecnologías de las cuales se beneficiaran sectores como el de educación y tener profesionales mejor capacitados con el uso de estas soluciones.</p>
+                </div>
+                <div class="card-glass shadow-colored border-top-pink">
+                    <div class="card-header-line">
+                        <span class="badge">VISIÓN</span>
+                        <hr>
+                    </div>
+                    <p>Ser reconocidos como representante número uno de soluciones audiovisuales integradas con el servicio queremos aparte de vender el hardware también brindar la venta del servicio "INSTALACION, MANTENIMIENTO Y REPARACION" ayudado a resellers y distribuidores a generar nuevos negocios y proyectos con todo el respaldo técnico.</p>
+                </div>
+            </div>
+
+            <!-- Stats grid 4 columnas -->
+            <div class="stats-grid-4" id="stats">
+                <div class="stat-card shadow-colored">
+                    <h3 class="stat-number text-magenta" data-target="80" data-suffix="+">0</h3>
+                    <p class="stat-label">Ferias y eventos cubiertos</p>
+                </div>
+                <div class="stat-card shadow-colored">
+                    <h3 class="stat-number text-magenta" data-target="28" data-suffix="">0</h3>
+                    <p class="stat-label">Años de experiencia</p>
+                </div>
+                <div class="stat-card shadow-colored">
+                    <h3 class="stat-number text-magenta" data-target="4000" data-suffix="+">0</h3>
+                    <p class="stat-label">Clientes atendidos</p>
+                </div>
+                <div class="stat-card shadow-colored">
+                    <h3 class="stat-number text-magenta" data-target="1000" data-suffix="+">0</h3>
+                    <p class="stat-label">Partners felices</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="proveedores section bg-light" id="proveedores" style="padding: 30px 0;">
+        <div class="container">
+            <div class="section-title-wrap text-center" style="margin-bottom: 0;">
+                <h2 class="section-title text-gradient">NUESTROS PROVEEDORES</h2>
+            </div>
+        </div>
+        
+        <div class="marquee-wrapper" style="margin-top: 30px;">
+            <div class="marquee">
+                <!-- Logos Reales de Proveedores -->
+                <img src="img/proveedores/Proveedor1.png" alt="Proveedor 1" class="partner-logo-img">
+                <img src="img/proveedores/Proveedor2.png" alt="Proveedor 2" class="partner-logo-img">
+                <img src="img/proveedores/Proveedor3.png" alt="Proveedor 2" class="partner-logo-img">
+                <img src="img/proveedores/Proveedor4.png" alt="Proveedor 4" class="partner-logo-img">
+                <img src="img/proveedores/Proveedor5.png" alt="Proveedor 5" class="partner-logo-img">
+                <img src="img/proveedores/Proveedor6.png" alt="Proveedor 6" class="partner-logo-img">
+                <img src="img/proveedores/Proveedor7.png" alt="Proveedor 7" class="partner-logo-img">
+                <!-- Duplicados para el efecto infinito -->
+                <img src="img/proveedores/Proveedor1.png" alt="Proveedor 1" class="partner-logo-img">
+                <img src="img/proveedores/Proveedor2.png" alt="Proveedor 2" class="partner-logo-img">
+                <img src="img/proveedores/Proveedor3.png" alt="Proveedor 2" class="partner-logo-img">
+                <img src="img/proveedores/Proveedor4.png" alt="Proveedor 4" class="partner-logo-img">
+                <img src="img/proveedores/Proveedor5.png" alt="Proveedor 5" class="partner-logo-img">
+                <img src="img/proveedores/Proveedor6.png" alt="Proveedor 6" class="partner-logo-img">
+                <img src="img/proveedores/Proveedor7.png" alt="Proveedor 7" class="partner-logo-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- Catálogo de Productos -->
+    <section class="catalogo section" id="catalogo">
+        <div class="container">
+            <div class="section-title-wrap text-center">
+                <h2 class="section-title">Catálogo de Productos</h2>
+                <p>Soluciones de alto rendimiento para cada necesidad.</p>
+            </div>
+            <!-- Wrapper para slider en mobile, grid en desktop -->
+            <div class="catalog-slider-wrapper mt-4">
+                <button class="catalog-arrow catalog-arrow--prev" id="catalogPrev" aria-label="Anterior">
+                    <i class='bx bx-chevron-left'></i>
+                </button>
+
+                <div class="catalog-track-container">
+                    <div class="product-grid" id="catalogGrid">
+                <!-- Producto 1 -->
+                <div class="product-card">
+                    <div class="product-img-box">
+                        <img src="https://digitalsignageweb.com/wp-content/uploads/2022/03/Totems-publicitarios.jpg" alt="Tótems interactivos">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Tótems interactivos</h3>
+                        <p class="product-desc">Indoor y outdoor con pantallas de alto brillo.</p>
+                        <a href="catalogo/totems.html" class="btn-text">Ver modelos <i class='bx bx-right-arrow-alt'></i></a>
+                    </div>
+                </div>
+                
+                <!-- Producto 2 -->
+                <div class="product-card">
+                    <div class="product-img-box">
+                        <img src="https://www.avasoluciones.com/wp-content/uploads/2021/08/Kiosco-interactivo-21pul.jpg" alt="Kioscos interactivos">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Kioscos interactivos</h3>
+                        <p class="product-desc">Atención autónoma, cartelería digital y directorios táctiles premium.</p>
+                        <a href="catalogo/kioscos.html" class="btn-text">Ver modelos <i class='bx bx-right-arrow-alt'></i></a>
+                    </div>
+                </div>
+
+                <!-- Producto 3 (Anterior Pizarras) -->
+                <div class="product-card">
+                    <div class="product-img-box">
+                        <img src="https://speechi.com/wp-content/uploads/2024/06/aplicacion-pizarra-interactiva-note-iolaos-touchify.jpg" alt="Pizarras interactivas">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Pizarras interactivas</h3>
+                        <p class="product-desc">Ideales para educación y colaboración corporativa. Alta precisión y conectividad.</p>
+                        <a href="catalogo-interactivas.html" class="btn-text">Ver modelos <i class='bx bx-right-arrow-alt'></i></a>
+                    </div>
+                </div>
+
+                <!-- Producto 5 -->
+                <div class="product-card">
+                    <div class="product-img-box">
+                        <img src="https://contactoav.com.co/wp-content/uploads/2024/10/alquiler-de-proyector-laser-panasonic-pt-req15-15-000-lumenes-430x454.png" alt="Proyectores y videomapping">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Proyectores y videomapping</h3>
+                        <p class="product-desc">Proyectores láser de alto brillo y sistemas de videomapping avanzado.</p>
+                        <a href="catalogo/proyectores.html" class="btn-text">Ver modelos <i class='bx bx-right-arrow-alt'></i></a>
+                    </div>
+                </div>
+
+                <!-- Producto 6 -->
+                <div class="product-card">
+                    <div class="product-img-box">
+                        <img src="https://29092874.s21i.faiusr.com/2/ABUIABACGAAgn9-txgYow5PguAYwhAc4oQU.jpg.webp" alt="Mini PC">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Mini PC</h3>
+                        <p class="product-desc">Computadoras compactas de alto poder para integraciones modulares y OPS.</p>
+                        <a href="catalogo/minipc.html" class="btn-text">Ver modelos <i class='bx bx-right-arrow-alt'></i></a>
+                    </div>
+                </div>
+
+                <!-- Producto 7 -->
+                <div class="product-card">
+                    <div class="product-img-box">
+                        <img src="https://image.made-in-china.com/202f0j00dSihePgAEpRI/Rolling-TV-Mount-TV-Stand-with-Wheels-for-Interactive-Whiteboard-Mobile-Stand-for-Home-School-Office.webp" alt="Soportes y estructuras">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Soportes y estructuras</h3>
+                        <p class="product-desc">Montajes seguros, movibles y motorizados para tus equipos.</p>
+                        <a href="catalogo/soportes.html" class="btn-text">Ver modelos <i class='bx bx-right-arrow-alt'></i></a>
+                    </div>
+                </div>
+                </div>
+                </div> <!-- /catalog-track-container -->
+
+                <button class="catalog-arrow catalog-arrow--next" id="catalogNext" aria-label="Siguiente">
+                    <i class='bx bx-chevron-right'></i>
+                </button>
+            </div> <!-- /catalog-slider-wrapper -->
+
+            <!-- Indicadores de puntos (mobile) -->
+            <div class="catalog-dots" id="catalogDots"></div>
+
+        </div>
+    </section>
+
+    <!-- Contáctanos -->
+    <section class="contacto section bg-main" id="contacto">
+        <div class="container">
+            <div class="section-title-wrap text-center">
+                <h2 class="section-title text-gradient">CONTÁCTANOS</h2>
+            </div>
+            
+            <div class="contacto-grid mt-4">
+                <div class="contacto-form-container card-minimal">
+                    <form id="contactForm" action="contacto.php" method="POST">
+                        <div class="form-group">
+                            <label for="nombre" class="label-upper">NOMBRE</label>
+                            <input type="text" id="nombre" name="nombre" class="form-control" required placeholder="Tu nombre">
+                        </div>
+                        <div class="form-group">
+                            <label for="correo" class="label-upper">CORREO</label>
+                            <input type="email" id="correo" name="correo" class="form-control" required placeholder="tucorreo@dominio.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="mensaje" class="label-upper">MENSAJE</label>
+                            <textarea id="mensaje" name="mensaje" rows="4" class="form-control" required placeholder="¿Cómo podemos ayudarte?"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-glow w-100 mt-2">ENVIAR</button>
+                        <p class="form-disclaimer">
+                            Al enviar este mensaje, aceptas nuestra <a href="javascript:void(0)" id="link-privacidad-form">Política de Tratamiento de Datos</a>.
+                        </p>
+                    </form>
+                    <div id="form-message" class="mt-2 text-center"></div>
+                </div>
+                
+                <div class="contacto-info">
+                    <h3 class="mb-4 text-purple">Soporte y ventas</h3>
+                    <div class="info-card-minimal">
+                        <div class="info-icon gradient-bg"><i class='bx bx-phone'></i></div>
+                        <div>
+                            <h4 class="label-upper text-purple mb-0">Teléfono</h4>
+                            <a href="tel:+573233848154" class="info-link">+57 323 384 8154</a>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card-minimal">
+                        <div class="info-icon gradient-bg"><i class='bx bx-envelope'></i></div>
+                        <div>
+                            <h4 class="label-upper text-purple mb-0">Email</h4>
+                            <a href="mailto:servicios@moratech.net" class="info-link">servicios@moratech.net</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de Página Premium (Mega Footer) -->
+    <footer class="footer-premium">
+        <div class="container footer-grid">
+            <!-- Columna 1: Branding y Social -->
+            <div class="footer-col footer-branding">
+                <div class="footer-logo">
+                    <span class="logo-mora">MORA</span><span class="logo-tech text-white">TECH</span>
+                </div>
+                <p class="footer-about">
+                    Pioneros en soluciones tecnológicas audiovisuales e interactivas para eventos en Latinoamérica. Elevando la señal de la innovación desde 2026.
+                </p>
+                <div class="footer-social">
+                    <a href="https://youtube.com/@moratechsas?si=5rr3c-7NZ5MOuRoQ" class="social-link" target="_blank" rel="noopener noreferrer" title="YouTube"><i class='bx bxl-youtube'></i></a>
+                    <a href="https://www.linkedin.com/company/moratech-sas/" class="social-link" target="_blank" rel="noopener noreferrer" title="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                    <a href="https://www.instagram.com/moratech_sas/" class="social-link" target="_blank" rel="noopener noreferrer" title="Instagram"><i class='bx bxl-instagram'></i></a>
+                    <a href="https://www.tiktok.com/@moratech.sas?is_from_webapp=1&sender_device=pc" class="social-link" target="_blank" rel="noopener noreferrer" title="TikTok"><i class='bx bxl-tiktok'></i></a>
+                    <a href="https://www.facebook.com/profile.php?id=61568673099872" class="social-link" target="_blank" rel="noopener noreferrer" title="Facebook"><i class='bx bxl-facebook'></i></a>
+                </div>
+            </div>
+
+            <!-- Columna 2: Nosotros -->
+            <div class="footer-col">
+                <h4 class="footer-title">La Empresa</h4>
+                <ul class="footer-links">
+                    <li><a href="#hero">Inicio</a></li>
+                    <li><a href="#nosotros">Acerca de nosotros</a></li>
+                    <li><a href="#mision">Nuestra Misión</a></li>
+                    <li><a href="#proveedores">Proveedores</a></li>
+                </ul>
+            </div>
+
+            <!-- Columna 3: Explorar -->
+            <div class="footer-col">
+                <h4 class="footer-title">Explorar</h4>
+                <ul class="footer-links">
+                    <li><a href="#catalogo">Catálogo de Productos</a></li>
+                    <li><a href="https://wa.me/573222878958" target="_blank" rel="noopener noreferrer">Soporte Técnico</a></li>
+                    <li><a href="#">Preguntas Frecuentes</a></li>
+                </ul>
+            </div>
+
+            <!-- Columna 4: Contacto Directo -->
+            <div class="footer-col footer-contact-col">
+                <h4 class="footer-title">Contacto</h4>
+                <ul class="footer-contact-list">
+                    <li><i class='bx bx-phone'></i> <a href="tel:+573233848154">+57 323 384 8154</a></li>
+                    <li><i class='bx bx-envelope'></i> <a href="mailto:servicios@moratech.net">servicios@moratech.net</a></li>
+                    <li><i class='bx bx-map'></i> Bogotá, Colombia</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Línea inferior de Copyright y Legal -->
+        <div class="footer-bottom-bar">
+            <div class="container footer-bottom-flex">
+                <div class="copyright">
+                    &copy; 2026 MoraTech. Todos los derechos reservados.
+                </div>
+                <div class="footer-legal">
+                    <a href="javascript:void(0)" id="link-privacidad">Privacidad</a>
+                    <a href="javascript:void(0)" id="link-terminos">Términos</a>
+                    <a href="javascript:void(0)" id="link-cookies">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Widget de Whatsapp Interactivo -->
+    <div class="whatsapp-widget-container">
+        <!-- El Cuadro de Mensaje (Oculto inicialmente) -->
+        <div class="whatsapp-chat-box" id="whatsappChatBox">
+            <div class="chat-box-header">
+                <div class="header-info">
+                    <i class='bx bxl-whatsapp'></i>
+                    <span>WhatsApp</span>
+                </div>
+                <button class="chat-box-close" id="closeChatBox"><i class='bx bx-x'></i></button>
+            </div>
+            <div class="chat-box-body">
+                <div class="chat-message">
+                    <p>Hola, ¿en qué podemos ayudarte?</p>
+                </div>
+                <a href="https://wa.me/573233848154" class="btn-open-chat" target="_blank" rel="noopener noreferrer">
+                    Abrir chat
+                </a>
+            </div>
+        </div>
+        
+        <!-- El Botón Flotante (Trigger) -->
+        <button class="whatsapp-float-trigger" id="whatsappTrigger" title="Chatea con nosotros">
+            <i class='bx bxl-whatsapp'></i>
+        </button>
+    </div>
+
+    <!-- Sistema de Información Legal (Modal) -->
+    <div class="legal-modal-overlay" id="legalModal">
+        <div class="legal-modal-content">
+            <div class="legal-modal-header">
+                <h3 id="legalTitle" class="ethnocentric-light">Título Legal</h3>
+                <button class="close-legal-modal" id="closeLegal"><i class='bx bx-x'></i></button>
+            </div>
+            <div class="legal-modal-body" id="legalText">
+                <!-- El contenido se inyecta dinámicamente vía JS -->
+            </div>
+            <div class="legal-modal-footer">
+                <button class="btn btn-small" id="closeLegalBtn">Entendido</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts Core -->
+    <script src="js/main.js"></script>
+</body>
+</html>

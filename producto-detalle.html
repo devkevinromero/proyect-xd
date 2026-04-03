@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalles del Modelo | MoraTech</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/ethnocentric" rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/catalogo.css">
+</head>
+<body class="bg-light">
+
+    <!-- Header Secundario -->
+    <header class="header header-sub bg-main shadow-sm">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <span class="logo-mora">MORA</span><span class="logo-tech">TECH</span>
+            </a>
+            <button onclick="window.history.back()" class="btn btn-outline-purple">
+                <i class='bx bx-left-arrow-alt'></i> Categorías
+            </button>
+        </div>
+    </header>
+
+    <div class="product-page">
+        <div class="container">
+            <div class="product-layout mt-4">
+                
+                <!-- Galería/Imagen del Producto -->
+                <div class="product-gallery card-minimal shadow-colored">
+                    <div class="gallery-main gradient-bg">
+                        <i id="prod-icon" class='bx bx-help-circle' style="font-size: 15rem; color: #fff; text-shadow: 0 10px 30px rgba(153,0,153,0.3);"></i>
+                    </div>
+                </div>
+
+                <!-- Info y Ficha Técnica -->
+                <div class="product-details">
+                    <span id="prod-badge" class="product-badge text-gradient">ESPECIFICACIONES DEL MODELO</span>
+                    <h1 id="prod-title" class="product-title-main">Buscando en catálogo...</h1>
+                    <p id="prod-subtitle" class="product-subtitle">Por favor espera un momento.</p>
+                    
+                    <!-- Tabs -->
+                    <div class="tabs mt-2" id="prod-tabs" style="display:none;">
+                        <button class="tab-btn active" onclick="switchTab('specs')">Ficha Técnica</button>
+                        <button class="tab-btn" onclick="switchTab('features')">Lo más destacado</button>
+                    </div>
+
+                    <!-- Contenido Tabs -->
+                    <div class="tab-content card-glass mt-2 active" id="tab-specs">
+                        <h3 class="mb-4">Componentes y Hardware</h3>
+                        
+                        <table class="specs-table">
+                            <tbody id="specs-body">
+                                <!-- Filas de especificacion inyectadas aqui -->
+                            </tbody>
+                        </table>
+
+                        <div class="mt-4" id="pdf-wrapper" style="display:none;">
+                            <a id="prod-pdf" href="#" target="_blank" class="btn btn-primary btn-glow w-100 text-center" style="display:flex; justify-content:center; align-items:center; gap:10px;">
+                                <i class='bx bxs-file-pdf' style="font-size:1.4rem;"></i> 
+                                DESCARGAR FICHA TÉCNICA (PDF)
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="tab-content card-glass mt-2" id="tab-features">
+                        <ul id="features-list" class="features-list">
+                            <!-- Filas de features inyectadas aqui -->
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts locales para la vista dinamica -->
+    <script src="js/productos.js"></script>
+    <script>
+        function switchTab(tabId) {
+            document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
+            document.querySelectorAll('.tab-btn').forEach(el => el.classList.remove('active'));
+            document.getElementById('tab-' + tabId).classList.add('active');
+            event.currentTarget.classList.add('active');
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            // Extraer el ID pasado por la pagina anterior (?id=edupro-75)
+            const urlParams = new URLSearchParams(window.location.search);
+            const id = urlParams.get('id');
+            const producto = productosDB.find(p => p.id === id);
+
+            if(!producto) {
+                document.getElementById('prod-title').innerText = "Producto no encontrado";
+                document.getElementById('prod-subtitle').innerText = "Lo sentimos, este modelo no existe en la base de datos local o fue retirado del catálogo.";
+                document.getElementById('prod-badge').innerText = "ERROR 404";
+                return;
+            }
+
+            // Población Dinamica de la Arquitectura
+            document.getElementById('prod-icon').className = `bx ${producto.icon_class}`;
+            document.getElementById('prod-title').innerText = producto.nombre;
+            document.getElementById('prod-subtitle').innerText = producto.subtitulo;
+            
+            document.getElementById('prod-tabs').style.display = 'flex';
+            document.getElementById('prod-pdf').href = producto.pdf;
+            document.getElementById('pdf-wrapper').style.display = 'block';
+
+            // Armar Fichas Tecnicas HTML
+            const specsBody = document.getElementById('specs-body');
+            for (const [key, value] of Object.entries(producto.specs)) {
+                const tr = document.createElement('tr');
+                tr.innerHTML = `<th>${key}</th><td>${value}</td>`;
+                specsBody.appendChild(tr);
+            }
+
+            // Armar Features Checklist
+            const featuresList = document.getElementById('features-list');
+            producto.features.forEach(feature => {
+                const li = document.createElement('li');
+                li.innerHTML = `<i class='bx bx-check-circle text-purple' style="margin-top:2px;"></i> <span style="line-height:1.4;">${feature}</span>`;
+                featuresList.appendChild(li);
+            });
+        });
+    </script>
+</body>
+</html>

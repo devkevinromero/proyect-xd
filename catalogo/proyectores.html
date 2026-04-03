@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo - Proyectores | MoraTech</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/ethnocentric" rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/catalogo.css">
+</head>
+<body class="bg-light">
+
+    <!-- Header Secundario -->
+    <header class="header header-sub bg-main shadow-sm">
+        <div class="container header-container">
+            <a href="../index.html" class="logo">
+                <span class="logo-mora">MORA</span><span class="logo-tech">TECH</span>
+            </a>
+            <a href="../index.html#catalogo" class="btn btn-outline-purple">
+                <i class='bx bx-left-arrow-alt'></i> Volver al Inicio
+            </a>
+        </div>
+    </header>
+
+    <div class="container" style="padding-top: 60px;">
+        <div class="section-title-wrap text-center">
+            <h1 class="section-title text-gradient">Serie Proyectores</h1>
+            <p style="margin-top: 15px;">Selecciona el modelo de su preferencia para visualizar su ficha técnica, manuales o interactuar con las innovaciones destacadas.</p>
+        </div>
+        
+        <div id="productos-list" class="product-grid" style="margin-top: 50px; margin-bottom: 80px;"></div>
+    </div>
+
+    <script src="../js/productos.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const listContainer = document.getElementById('productos-list');
+            const modelos = productosDB.filter(p => p.categoria === 'proyectores');
+            modelos.forEach(p => {
+                const card = document.createElement('div');
+                card.className = 'product-card shadow-colored';
+                card.style.display = 'flex';
+                card.style.flexDirection = 'column';
+                card.style.height = '100%';
+
+                card.innerHTML = `
+                    <div class="product-img-box" style="background:#fff;">
+                        <i class='bx ${p.icon_class} product-icon' style="font-size:7rem;"></i>
+                    </div>
+                    <div class="product-info" style="display:flex; flex-direction:column; flex-grow: 1; padding: 30px;">
+                        <h3 class="product-title" style="flex-grow:1;">${p.nombre}</h3>
+                        <a href="../producto-detalle.html?id=${p.id}" class="btn btn-primary btn-glow w-100 text-center" style="margin-top: 20px;">Visitar Modelo</a>
+                    </div>
+                `;
+                listContainer.appendChild(card);
+            });
+        });
+    </script>
+</body>
+</html>
