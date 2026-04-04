@@ -23,6 +23,21 @@
     --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
 }
 
+/* Inyeccion Directa de Fuente para maximo reconocimiento en moviles */
+@font-face {
+    font-family: 'Ethnocentric';
+    font-style: normal;
+    font-weight: 400;
+    src: local('Ethnocentric'), url('https://fonts.cdnfonts.com/s/14894/Ethnocentric Rg.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Ethnocentric Regular';
+    font-style: normal;
+    font-weight: 400;
+    src: local('Ethnocentric Regular'), url('https://fonts.cdnfonts.com/s/14894/Ethnocentric Rg.woff') format('woff');
+}
+
 /* Reset Basico */
 * {
     margin: 0;
@@ -222,7 +237,7 @@ p {
 }
 
 .logo {
-    font-family: 'Ethnocentric', 'Ethnocentric Regular', sans-serif; /* Triple capa de reconocimiento para moviles */
+    font-family: 'Ethnocentric', 'Ethnocentric Regular', sans-serif !important; /* Blindaje de branding */
     font-size: 1.8rem;
     font-weight: 800;
     letter-spacing: -0.5px;
@@ -743,7 +758,7 @@ p {
 
 .footer-branding .footer-logo {
     margin-bottom: 20px;
-    font-family: 'Ethnocentric', 'Ethnocentric Regular', sans-serif; /* Triple capa de reconocimiento para moviles */
+    font-family: 'Ethnocentric', 'Ethnocentric Regular', sans-serif !important; /* Blindaje de branding footer */
     font-weight: 400;      /* Logo en versión Regular */
     font-size: 1.8rem;
 }
