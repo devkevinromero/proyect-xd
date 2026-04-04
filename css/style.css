@@ -28,14 +28,14 @@
     font-family: 'Ethnocentric';
     font-style: normal;
     font-weight: 400;
-    src: local('Ethnocentric'), url('https://fonts.cdnfonts.com/s/14894/Ethnocentric Rg.woff') format('woff');
+    src: local('Ethnocentric'), url('https://fonts.cdnfonts.com/s/14894/Ethnocentric%20Rg.woff') format('woff');
 }
 
 @font-face {
     font-family: 'Ethnocentric Regular';
     font-style: normal;
     font-weight: 400;
-    src: local('Ethnocentric Regular'), url('https://fonts.cdnfonts.com/s/14894/Ethnocentric Rg.woff') format('woff');
+    src: local('Ethnocentric Regular'), url('https://fonts.cdnfonts.com/s/14894/Ethnocentric%20Rg.woff') format('woff');
 }
 
 /* Reset Basico */
@@ -237,7 +237,7 @@ p {
 }
 
 .logo {
-    font-family: 'Ethnocentric', 'Ethnocentric Regular', sans-serif !important; /* Blindaje de branding */
+    font-family: 'Ethnocentric', 'Ethnocentric Regular' !important; /* Blindaje de branding sin fallback */
     font-size: 1.8rem;
     font-weight: 800;
     letter-spacing: -0.5px;
@@ -758,7 +758,7 @@ p {
 
 .footer-branding .footer-logo {
     margin-bottom: 20px;
-    font-family: 'Ethnocentric', 'Ethnocentric Regular', sans-serif !important; /* Blindaje de branding footer */
+    font-family: 'Ethnocentric', 'Ethnocentric Regular' !important; /* Blindaje de branding footer sin fallback */
     font-weight: 400;      /* Logo en versión Regular */
     font-size: 1.8rem;
 }
