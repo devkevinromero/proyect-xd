@@ -222,7 +222,7 @@ p {
 }
 
 .logo {
-    font-family: 'Ethnocentric', sans-serif;
+    font-family: 'Ethnocentric', 'Ethnocentric Regular', sans-serif; /* Triple capa de reconocimiento para moviles */
     font-size: 1.8rem;
     font-weight: 800;
     letter-spacing: -0.5px;
@@ -743,7 +743,7 @@ p {
 
 .footer-branding .footer-logo {
     margin-bottom: 20px;
-    font-family: 'Ethnocentric', sans-serif;
+    font-family: 'Ethnocentric', 'Ethnocentric Regular', sans-serif; /* Triple capa de reconocimiento para moviles */
     font-weight: 400;      /* Logo en versión Regular */
     font-size: 1.8rem;
 }
@@ -765,7 +765,7 @@ p {
 
 .footer-col h4 {
     color: white;
-    font-family: 'Ethnocentric', sans-serif;
+    font-family: 'Ethnocentric', 'Ethnocentric Regular', sans-serif;
     font-weight: 200;      /* Versión Light */
     font-size: 0.85rem;    /* Un poco más pequeño para que no se vea tan ancha */
     margin-bottom: 25px;
