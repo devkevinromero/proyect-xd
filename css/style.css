@@ -1,3 +1,6 @@
+@charset "utf-8";
+@import url('https://fonts.cdnfonts.com/css/ethnocentric');
+
 /* Variables de CSS */
 :root {
     --primary: #990099;    /* Color morado oficial MoraTech */
@@ -20,27 +23,12 @@
     --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
     
     --font-main: 'Inter', sans-serif;
+    --font-tech: 'Ethnocentric', sans-serif;
     --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
 }
 
-/* Inyeccion Directa de Fuente para maximo reconocimiento en moviles */
-@font-face {
-    font-family: 'Ethnocentric';
-    font-style: normal;
-    font-weight: 400;
-    src: local('Ethnocentric'), 
-         url('fonts/ethnocentric_rg.woff2') format('woff2'),
-         url('fonts/ethnocentric_rg.woff') format('woff');
-}
-
-@font-face {
-    font-family: 'Ethnocentric Regular';
-    font-style: normal;
-    font-weight: 400;
-    src: local('Ethnocentric Regular'), 
-         url('fonts/ethnocentric_rg.woff2') format('woff2'),
-         url('fonts/ethnocentric_rg.woff') format('woff');
-}
+/* Tipografía Online eliminando fallos locales */
+/* El import se realiza en el index.html para máxima compatibilidad */
 
 /* Reset Basico */
 * {
@@ -141,7 +129,7 @@ p {
     margin-bottom: 0.5rem;
 }
 .section-title {
-    font-family: 'Ethnocentric', sans-serif;
+    font-family: var(--font-tech);
     font-size: 2.5rem;
     color: var(--text-dark);
 }
@@ -241,7 +229,7 @@ p {
 }
 
 .logo {
-    font-family: 'Ethnocentric', 'Ethnocentric Regular' !important; /* Blindaje de branding sin fallback */
+    font-family: var(--font-tech) !important; /* Blindaje de branding sin fallback */
     font-size: 1.8rem;
     font-weight: 800;
     letter-spacing: -0.5px;
@@ -762,7 +750,7 @@ p {
 
 .footer-branding .footer-logo {
     margin-bottom: 20px;
-    font-family: 'Ethnocentric', 'Ethnocentric Regular' !important; /* Blindaje de branding footer sin fallback */
+    font-family: var(--font-tech) !important; /* Blindaje de branding footer */
     font-weight: 400;      /* Logo en versión Regular */
     font-size: 1.8rem;
 }
@@ -784,7 +772,7 @@ p {
 
 .footer-col h4 {
     color: white;
-    font-family: 'Ethnocentric', 'Ethnocentric Regular', sans-serif;
+    font-family: var(--font-tech), sans-serif;
     font-weight: 200;      /* Versión Light */
     font-size: 0.85rem;    /* Un poco más pequeño para que no se vea tan ancha */
     margin-bottom: 25px;
