@@ -28,14 +28,18 @@
     font-family: 'Ethnocentric';
     font-style: normal;
     font-weight: 400;
-    src: local('Ethnocentric'), url('https://fonts.cdnfonts.com/s/14894/Ethnocentric%20Rg.woff') format('woff');
+    src: local('Ethnocentric'), 
+         url('fonts/ethnocentric_rg.woff2') format('woff2'),
+         url('fonts/ethnocentric_rg.woff') format('woff');
 }
 
 @font-face {
     font-family: 'Ethnocentric Regular';
     font-style: normal;
     font-weight: 400;
-    src: local('Ethnocentric Regular'), url('https://fonts.cdnfonts.com/s/14894/Ethnocentric%20Rg.woff') format('woff');
+    src: local('Ethnocentric Regular'), 
+         url('fonts/ethnocentric_rg.woff2') format('woff2'),
+         url('fonts/ethnocentric_rg.woff') format('woff');
 }
 
 /* Reset Basico */
